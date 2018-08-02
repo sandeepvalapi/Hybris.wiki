@@ -1,0 +1,1 @@
+# Setting up smartedit on local machine

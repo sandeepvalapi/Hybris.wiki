@@ -1,1 +1,1 @@
-![Hybris](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwimyviwyIfoAhVNeysKHf_MBkcQjRx6BAgBEAQ&url=https%3A%2F%2Fproductsup.io%2Fpartners%2Fsap-hybris%2F&psig=AOvVaw2MpkvWrcIrZcr9xYb25JBJ&ust=1583643087651770)
+![Hybris](https://github.com/sandeepvalapi/Hybris/blob/docs_images/images/sap_hybris.png)

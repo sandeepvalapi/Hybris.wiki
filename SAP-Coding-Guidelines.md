@@ -1,1 +1,1 @@
-This section helps you to learn coding guide lines of SAP
+Coding Standards for Hybris/J2EE 

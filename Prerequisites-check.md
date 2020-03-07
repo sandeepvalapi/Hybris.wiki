@@ -24,3 +24,8 @@ Alternately, you can change your default shell by executing the following comman
 `chsh -s bin/bash`
 
 After you do one of these, open a new shell window, and your .bash_profile should be sourced.
+
+
+Configure Verfied Keys 
+Follow below link for setting verified identity
+http://blog.brew.com.hk/verified-commits-github/

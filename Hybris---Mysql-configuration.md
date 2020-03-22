@@ -1,1 +1,0 @@
-## Configure Hybris with MySql 

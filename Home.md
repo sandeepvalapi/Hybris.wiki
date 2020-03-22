@@ -1,4 +1,4 @@
 Welcome to the Hybris wiki!
 
-> Here are some observations i had on Hybris
+> Started this space as my running links to start with hybris helpful links
 

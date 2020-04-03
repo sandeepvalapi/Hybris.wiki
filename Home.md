@@ -1,4 +1,3 @@
 Welcome to the Hybris wiki!
 
-> Started this space as my running links to start with hybris helpful links
-
+> Started this space to hold important web links for Hybris Development
